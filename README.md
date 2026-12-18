@@ -1,1 +1,0 @@
-# accident-alert-system
